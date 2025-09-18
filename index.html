@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Открыть ссылку</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      flex-direction: column;
+    }
+    h1 {
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 15px 25px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #fff;
+      background: #e91e63;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Чтобы открыть ссылку — нажми ниже 👇</h1>
+  <a href="redirect.html" class="button">Открыть</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перенаправление...</title>
+  <meta http-equiv="refresh" content="2;url=https://onlyfans.com/annetwaves">
+  <script>
+    setTimeout(function(){
+      window.location.href = "https://onlyfans.com/annetwaves";
+    }, 1000);
+  </script>
+</head>
+<body style="background:#000; color:#fff; display:flex; justify-content:center; align-items:center; height:100vh; font-family:Arial, sans-serif; text-align:center; flex-direction:column;">
+  <h2>Загружаем ссылку... 🔗</h2>
+  <p style="margin-top:15px;">Если автоматический переход не сработал — <a href="https://onlyfans.com/annetwaves" style="color:#e91e63;">нажми сюда</a></p>
+</body>
+</html>
